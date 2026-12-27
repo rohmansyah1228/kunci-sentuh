@@ -1,5 +1,5 @@
-versionCode=7
-versionName=1.6
-file=KunciSentuh-1.6.apk
-sha256=bb9facbac95f3f83900cb428b4a07697233169c1ac26f6f0b5e15244e1a16e7d
-notes=Kunci tidak terbuka sendiri saat sistem mematikan aplikasi, dan perbaikan papan PIN.
+versionCode=8
+versionName=1.7
+file=KunciSentuh-1.7.apk
+sha256=53c47e97b2fb596a258bcccc1d02760287e7156a086467f3e2f39a591b6ec2a5
+notes=Ukuran gembok, kunci otomatis, dan pengaturan tombol samping.
