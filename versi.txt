@@ -1,0 +1,5 @@
+versionCode=4
+versionName=1.3
+file=KunciSentuh-1.3.apk
+sha256=2e1770f1e0dcae3bf67ebfe0b581a0ef2f38635697fb3c244727f67aa129e8b0
+notes=Fitur update dan pengaturan lama menahan gembok.
