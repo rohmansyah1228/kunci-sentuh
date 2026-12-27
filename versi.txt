@@ -1,5 +1,5 @@
-versionCode=6
-versionName=1.5
-file=KunciSentuh-1.5.apk
-sha256=921755ec255dc5e485ddba2458ebb53af9d8536ac21836f5c9a1886d4f4a6b82
-notes=Gembok tetap ada atau muncul lagi setelah aplikasi ditutup.
+versionCode=7
+versionName=1.6
+file=KunciSentuh-1.6.apk
+sha256=bb9facbac95f3f83900cb428b4a07697233169c1ac26f6f0b5e15244e1a16e7d
+notes=Kunci tidak terbuka sendiri saat sistem mematikan aplikasi, dan perbaikan papan PIN.
