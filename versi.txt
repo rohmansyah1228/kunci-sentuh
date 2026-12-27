@@ -1,5 +1,5 @@
-versionCode=9
-versionName=1.8
-file=KunciSentuh-1.8.apk
-sha256=fec07c0d9225a8747e797debe8573b806dc24f32d9835d32903fb0b8e7381164
-notes=Tombol samping tidak tersangkut saat layar terkunci.
+versionCode=10
+versionName=1.9
+file=KunciSentuh-1.9.apk
+sha256=cd366bd914dfa98c1c3373074b15bea38cd3d159eb828f659deaee831c326fc3
+notes=Tampilan baru yang lebih rapi dan mudah dipakai di mobil.
