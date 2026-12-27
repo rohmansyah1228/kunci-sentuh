@@ -1,5 +1,5 @@
-versionCode=10
-versionName=1.9
-file=KunciSentuh-1.9.apk
-sha256=cd366bd914dfa98c1c3373074b15bea38cd3d159eb828f659deaee831c326fc3
-notes=Tampilan baru yang lebih rapi dan mudah dipakai di mobil.
+versionCode=11
+versionName=1.9.1
+file=KunciSentuh-1.9.1.apk
+sha256=350b1423bb019a7bd84852751f24666622e0064ec9c2aef97dbf2d06cc8567d2
+notes=Perbaikan tampilan dan kunci.
