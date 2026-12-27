@@ -1,5 +1,5 @@
-versionCode=4
-versionName=1.3
-file=KunciSentuh-1.3.apk
-sha256=2e1770f1e0dcae3bf67ebfe0b581a0ef2f38635697fb3c244727f67aa129e8b0
-notes=Fitur update dan pengaturan lama menahan gembok.
+versionCode=5
+versionName=1.4
+file=KunciSentuh-1.4.apk
+sha256=f5627e1f870879b4e7a1d994d664911213f152b24de1e60e52455d2bc2757721
+notes=Kunci tetap bisa dibuka saat anak menyentuh layar, dan perbaikan lainnya.
