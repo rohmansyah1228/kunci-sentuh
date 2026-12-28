@@ -1,5 +1,5 @@
-versionCode=11
-versionName=1.9.1
-file=KunciSentuh-1.9.1.apk
-sha256=350b1423bb019a7bd84852751f24666622e0064ec9c2aef97dbf2d06cc8567d2
-notes=Perbaikan tampilan dan kunci.
+versionCode=12
+versionName=1.9.2
+file=KunciSentuh-1.9.2.apk
+sha256=fdc524a43bedd9802f5225d567ceec56fc3034b61dd1c8be3adb1f5a5c6d95d3
+notes=Gembok kembali saat Mode kuat dimatikan sistem, dan catatan Riwayat.
