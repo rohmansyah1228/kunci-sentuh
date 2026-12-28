@@ -1,5 +1,5 @@
-versionCode=13
-versionName=1.9.3
-file=KunciSentuh-1.9.3.apk
-sha256=b7777ce6caab37194f30111da8ed0b0fbc6b44e19301e5184938a20064e91561
-notes=Penjaga gembok: gembok kembali setelah mobil dimatikan.
+versionCode=14
+versionName=1.9.4
+file=KunciSentuh-1.9.4.apk
+sha256=3c467b71335d2e7b55a50c5018f37fa06aeb5db416b64eefa86675ca8d084cea
+notes=Status Penjaga, Mode kuat, dan Riwayat kini akurat.
