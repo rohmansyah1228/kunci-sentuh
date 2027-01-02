@@ -1,5 +1,5 @@
-versionCode=15
-versionName=1.9.5
-file=KunciSentuh-1.9.5.apk
-sha256=e711723304eab8c0181765f9e8231d0ab461b8b094ea514655a120af11a83613
-notes=Bilah atas ditutup saat terkunci, dan tombol power ikut ditahan di Mode kuat.
+versionCode=16
+versionName=1.9.6
+file=KunciSentuh-1.9.6.apk
+sha256=3e9253d6b4992b89c74032ada7fb163d8eecb7871dce2f35a1c6ac893fc61b42
+notes=Tombol navigasi di bagian atas ikut tertutup di Mode kuat.
