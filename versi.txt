@@ -1,5 +1,5 @@
-versionCode=16
-versionName=1.9.6
-file=KunciSentuh-1.9.6.apk
-sha256=3e9253d6b4992b89c74032ada7fb163d8eecb7871dce2f35a1c6ac893fc61b42
-notes=Tombol navigasi di bagian atas ikut tertutup di Mode kuat.
+versionCode=17
+versionName=1.9.7
+file=KunciSentuh-1.9.7.apk
+sha256=897831ea98fdbcd7893ef3da472712a72f82efcc0829d1b114a81f9c91ae7000
+notes=Mode kuat bisa menyala lagi otomatis setelah kontak dimatikan.
