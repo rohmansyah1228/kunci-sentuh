@@ -1,5 +1,5 @@
-versionCode=14
-versionName=1.9.4
-file=KunciSentuh-1.9.4.apk
-sha256=3c467b71335d2e7b55a50c5018f37fa06aeb5db416b64eefa86675ca8d084cea
-notes=Status Penjaga, Mode kuat, dan Riwayat kini akurat.
+versionCode=15
+versionName=1.9.5
+file=KunciSentuh-1.9.5.apk
+sha256=e711723304eab8c0181765f9e8231d0ab461b8b094ea514655a120af11a83613
+notes=Bilah atas ditutup saat terkunci, dan tombol power ikut ditahan di Mode kuat.
